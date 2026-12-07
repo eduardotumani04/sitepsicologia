@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Arrow } from "@/components/arrow";
 import { ContactInvitation } from "@/components/contact-invitation";
+import { PortraitCarousel } from "@/components/portrait-carousel";
 import { SectionLabel } from "@/components/section-label";
 import { EditorialImage } from "@/components/editorial-image";
 import { StructuredData } from "@/components/structured-data";
@@ -23,15 +24,7 @@ export default function Home() {
               <div><p>Eduardo Villela Tumani</p><span>Psicólogo — CRP 06/127526</span></div>
             </div>
           </div>
-          <figure className="hero-portrait">
-            <div className="portrait-image">
-              {/* eslint-disable-next-line @next/next/no-img-element -- SVG local de 1 KB: não há redimensionamento a otimizar; dispensa o JavaScript do componente Image. */}
-              <img src="/images/espaco-retrato.svg" alt="Composição abstrata em tons naturais." width={720} height={900} loading="eager" decoding="async" fetchPriority="high" />
-              <span className="portrait-top-label">Presença. Escuta. Contexto.</span>
-              <div className="portrait-placeholder-label"><span className="portrait-monogram" aria-hidden="true">ev<span>t.</span></span></div>
-            </div>
-            <figcaption><span>O cuidado começa na escuta.</span><span aria-hidden="true">01 / 01</span></figcaption>
-          </figure>
+          <PortraitCarousel />
         </div>
       </section>
 
